@@ -1,0 +1,6 @@
+__pycache__/
+*.ckpt
+*.safetensors
+dados/imagens/*.jpg
+dados/imagens/*.png
+.ipynb_checkpoints/

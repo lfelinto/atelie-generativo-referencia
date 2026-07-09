@@ -1,0 +1,20 @@
+{"file_name": "img_000.jpg", "text": "estilo_ukiyoe, uma grande onda encurvada sobre tres barcos, com o monte fuji pequeno ao fundo"}
+{"file_name": "img_001.jpg", "text": "estilo_ukiyoe, viajantes surpreendidos pelo vento que espalha papeis, com o monte fuji ao fundo"}
+{"file_name": "img_002.jpg", "text": "estilo_ukiyoe, cavaleiros numa trilha de montanha com o monte fuji nevado ao fundo"}
+{"file_name": "img_003.jpg", "text": "estilo_ukiyoe, o monte fuji e seu reflexo invertido em um lago calmo"}
+{"file_name": "img_004.jpg", "text": "estilo_ukiyoe, uma praia curva de frente para o mar com o monte fuji ao longe"}
+{"file_name": "img_005.jpg", "text": "estilo_ukiyoe, um lago sereno entre montanhas com o monte fuji ao fundo"}
+{"file_name": "img_006.jpg", "text": "estilo_ukiyoe, um tanoeiro trabalhando dentro de um grande barril que emoldura o monte fuji"}
+{"file_name": "img_007.jpg", "text": "estilo_ukiyoe, guindastes em um campo pantanoso ao amanhecer com o monte fuji ao fundo"}
+{"file_name": "img_008.jpg", "text": "estilo_ukiyoe, um grande barco a vela cortando o mar com o monte fuji distante"}
+{"file_name": "img_009.jpg", "text": "estilo_ukiyoe, a ilha de enoshima na mare baixa com o monte fuji ao fundo"}
+{"file_name": "img_010.jpg", "text": "estilo_ukiyoe, barcos de pesca ancorados perto de uma ilha ao entardecer"}
+{"file_name": "img_011.jpg", "text": "estilo_ukiyoe, serradores cortando uma grande tabua de madeira nas montanhas"}
+{"file_name": "img_012.jpg", "text": "estilo_ukiyoe, pequenos barcos em aguas tranquilas perto da costa"}
+{"file_name": "img_013.jpg", "text": "estilo_ukiyoe, um barco-casa ancorado ao amanhecer com garcas voando"}
+{"file_name": "img_014.jpg", "text": "estilo_ukiyoe, pessoas contemplando o por do sol sobre a ponte ryogoku"}
+{"file_name": "img_015.jpg", "text": "estilo_ukiyoe, visitantes num terraco de templo de madeira olhando o monte fuji"}
+{"file_name": "img_016.jpg", "text": "estilo_ukiyoe, camponeses estendendo tecidos brancos para secar perto de um rio"}
+{"file_name": "img_017.jpg", "text": "estilo_ukiyoe, viajantes e uma carreta puxada por boi numa estrada arborizada"}
+{"file_name": "img_018.jpg", "text": "estilo_ukiyoe, trabalhadores em telhados de casas a beira-mar"}
+{"file_name": "img_019.jpg", "text": "estilo_ukiyoe, cena movimentada de interior com muitas figuras em quimonos coloridos"}
