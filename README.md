@@ -9,9 +9,15 @@ Hugging Face Spaces.
 - **LoRA no Hub:** _adicione o link aqui_
 
 ## Como executar
+Cada notebook tem uma célula de **setup automático** (clona o repo e baixa/prepara os dados
+sozinha) — basta abrir no Colab, ligar a GPU T4 e executar. Nenhum upload manual é necessário.
+
 1. `notebooks/01_dataset.ipynb` — monta e legenda o dataset (BLIP + revisão manual).
+   [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lfelinto/atelie-generativo-referencia/blob/master/notebooks/01_dataset.ipynb)
 2. `notebooks/02_treino_lora.ipynb` — treina 2 configs (rank 4 e 8) na T4 e publica no Hub.
+   [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lfelinto/atelie-generativo-referencia/blob/master/notebooks/02_treino_lora.ipynb)
 3. `notebooks/03_avaliacao.ipynb` — grade comparativa, CLIPScore e checagem de memorização.
+   [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lfelinto/atelie-generativo-referencia/blob/master/notebooks/03_avaliacao.ipynb)
 4. `app/app.py` — aplicação Gradio; publique no Spaces com o token em *Secrets*.
 
 ## Estrutura
