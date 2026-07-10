@@ -4,3 +4,4 @@ __pycache__/
 dados/imagens/*.jpg
 dados/imagens/*.png
 .ipynb_checkpoints/
+dataset.zip
