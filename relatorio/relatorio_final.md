@@ -1,6 +1,6 @@
 # Relatório Final — Ateliê Generativo
 **Disciplina:** Inteligência Artificial Generativa e Modelos Multimodais — UniCEUB
-**Autor:** Romes Heriberto (solução de referência) · **Estilo:** Ukiyo-e (gravura japonesa do período Edo) · **Token:** `estilo_ukiyoe`
+**Autor:** lfelinto · **Estilo:** Ukiyo-e (gravura japonesa do período Edo) · **Token:** `estilo_ukiyoe`
 
 ---
 

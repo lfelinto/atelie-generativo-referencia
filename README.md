@@ -1,4 +1,4 @@
-# Ateliê Generativo — solução de referência
+# Ateliê Generativo
 
 Fine-tuning de um modelo de difusão (Stable Diffusion) com **LoRA** em um estilo visual
 próprio, integrado a um **pipeline multimodal** (texto → imagem → áudio) publicado no
@@ -16,7 +16,7 @@ Hugging Face Spaces.
 
 ## Estrutura
 ```
-atelie-generativo-referencia/
+atelie-generativo/
 ├── README.md
 ├── MODEL_CARD.md
 ├── dados/

@@ -54,7 +54,7 @@ demo = gr.Interface(
     outputs=[gr.Textbox(label="Prompt expandido"),
              gr.Image(label="Imagem gerada"),
              gr.Audio(label="Narração")],
-    title="Ateliê Generativo — Solução de referência",
+    title="Ateliê Generativo",
     description="Digite um tema curto. Um LLM expande em descrição visual, o LoRA gera a imagem no estilo treinado e um TTS narra.",
 )
 
