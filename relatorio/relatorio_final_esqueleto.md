@@ -1,5 +1,5 @@
 # Relatório Final — Ateliê Generativo
-**Equipe/Autor:** Prof. lfelinto · **Estilo:** Ukiyo-e
+**Equipe/Autor:** lfelinto · **Estilo:** Ukiyo-e
 
 ## 1. Introdução e escolha do estilo
 Descrever o estilo escolhido, por que é coeso e viável, e o token de estilo adotado.
